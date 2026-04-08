@@ -85,11 +85,6 @@ class Program
         Console.WriteLine("Ingrese un la longitud del vector:");
         n = int.Parse(Console.ReadLine());
 
-        var ascendentes = new orden()
-        Console.WriteLine("Ascendente" + ascendentes);
-
-        var descendeste = new descendente();
-        Console.WriteLine("Descendente"+ descendeste);
 
     }
 }

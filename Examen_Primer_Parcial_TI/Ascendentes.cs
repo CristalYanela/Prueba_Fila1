@@ -2,10 +2,57 @@
 
 public class Ascendentes : IVector
 {
-    private orden ordenascende = new orden();
+    int k = 0;
     public int vector(int n, int i, int k = 0)
     {
-        return ordenascende.ascendente(n, i);
+        return ascendente(n, i);
 
+    }
+    public int ascendente(int n, int i)
+    {
+        int[] v = new int[n];
+        int[] v2 = new int[n];
+        bool[] b = new bool[n];
+        while (i < n)
+        {
+            Console.Write("Ingrese valor [" + i + "]: ");
+            v[i] = int.Parse(Console.ReadLine());
+            i++;
+        }
+        if (v.Length > 0)
+        {
+            throw new BusinessRuleException(
+                $"No ingresar numeros negativos "
+             );
+
+        }
+        //ascendente
+        k = 0;
+        while (k < n)
+        {
+            int m = 999999;
+            int pos = -1;
+
+            for (i = 0; i < n; i++)
+            {
+                if (b[i] == false)
+                {
+                    if (v[i] < m)
+                    {
+                        m = v[i];
+                        pos = i;
+                    }
+                }
+            }
+
+            v2[k] = pos;
+            b[pos] = true;
+            k++;
+        }
+        return k;
+        for (i = 0; i < n; i++)
+        {
+            return k;
+        }
     }
 }

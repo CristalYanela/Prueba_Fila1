@@ -2,9 +2,13 @@
 
 public class Servicio
 {
-    private IVector vector;
-    public Servicio()
+    private readonly IVector vector;
+    public Servicio( IVector vect)
     {
+        this.vector = vect;
+    }
 
+    public int orden(int i, int j){
+        return vector.vector(i, j);
     }
 }
