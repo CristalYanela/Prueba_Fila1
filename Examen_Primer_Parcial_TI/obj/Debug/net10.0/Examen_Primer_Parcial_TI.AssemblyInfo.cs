@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Examen_Primer_Parcial_TI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5cc9ff74dc71b10d126977b5793b038c3d41b521")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9cc76ad446509b8f75a602508f21a594dd57efb8")]
 [assembly: System.Reflection.AssemblyProductAttribute("Examen_Primer_Parcial_TI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Examen_Primer_Parcial_TI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
