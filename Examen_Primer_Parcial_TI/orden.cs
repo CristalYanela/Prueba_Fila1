@@ -14,7 +14,13 @@ public class orden
             v[i] = int.Parse(Console.ReadLine());
             i++;
         }
+        if (v.Length > 0)
+        {
+            throw new BusinessRuleException(
+                $"No ingresar numeros negativos "
+             );
 
+        }
         //ascendente
         k = 0;
         while (k < n)
@@ -54,6 +60,13 @@ public class orden
             Console.Write("Ingrese valor [" + i + "]: ");
             v[i] = int.Parse(Console.ReadLine());
             i++;
+        }
+        if (v.Length > 0)
+        {
+            throw new BusinessRuleException(
+                $"No ingresar numeros negativos "
+             );
+
         }
 
         //descendente

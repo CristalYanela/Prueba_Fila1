@@ -5,15 +5,12 @@ class Program
 {
     static void Main(string[] args)
     {
-        int n, i = 0, k = 0;
-
+        /*int n, i = 0, k = 0;
         Console.Write("Ingrese tamaño del vector: ");
         n = int.Parse(Console.ReadLine());
-
         int[] v = new int[n];
         int[] v2 = new int[n];
         bool[] b = new bool[n];
-
         // ingreso de datos
         while (i < n)
         {
@@ -21,7 +18,6 @@ class Program
             v[i] = int.Parse(Console.ReadLine());
             i++;
         }
-
         // ORDENAMIENTO ASCENDENTE
         k = 0;
         while (k < n)
@@ -45,7 +41,6 @@ class Program
             b[pos] = true;
             k++;
         }
-
         Console.WriteLine("\nVector ordenado ascendente:");
         for (i = 0; i < n; i++)
         {
@@ -81,11 +76,12 @@ class Program
             b[pos] = true;
             k++;
         }
-
         Console.WriteLine("\nVector ordenado descendente:");
         for (i = 0; i < n; i++)
         {
             Console.WriteLine(v[v2[i]]);
-        }
+        }*/
+        Console.WriteLine("Ingrese un la longitud del vector:");
+
     }
 }
