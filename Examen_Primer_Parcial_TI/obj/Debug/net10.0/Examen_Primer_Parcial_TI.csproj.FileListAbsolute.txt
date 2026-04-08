@@ -1,0 +1,28 @@
+D:\Repositorios\Organizations\FISEI-Tecnologias y Desarrollo Web\Examen_Primer_Parcial_TI\Examen_Primer_Parcial_TI\bin\Debug\net10.0\Examen_Primer_Parcial_TI.exe
+D:\Repositorios\Organizations\FISEI-Tecnologias y Desarrollo Web\Examen_Primer_Parcial_TI\Examen_Primer_Parcial_TI\bin\Debug\net10.0\Examen_Primer_Parcial_TI.deps.json
+D:\Repositorios\Organizations\FISEI-Tecnologias y Desarrollo Web\Examen_Primer_Parcial_TI\Examen_Primer_Parcial_TI\bin\Debug\net10.0\Examen_Primer_Parcial_TI.runtimeconfig.json
+D:\Repositorios\Organizations\FISEI-Tecnologias y Desarrollo Web\Examen_Primer_Parcial_TI\Examen_Primer_Parcial_TI\bin\Debug\net10.0\Examen_Primer_Parcial_TI.dll
+D:\Repositorios\Organizations\FISEI-Tecnologias y Desarrollo Web\Examen_Primer_Parcial_TI\Examen_Primer_Parcial_TI\bin\Debug\net10.0\Examen_Primer_Parcial_TI.pdb
+D:\Repositorios\Organizations\FISEI-Tecnologias y Desarrollo Web\Examen_Primer_Parcial_TI\Examen_Primer_Parcial_TI\obj\Debug\net10.0\Examen_Primer_Parcial_TI.GeneratedMSBuildEditorConfig.editorconfig
+D:\Repositorios\Organizations\FISEI-Tecnologias y Desarrollo Web\Examen_Primer_Parcial_TI\Examen_Primer_Parcial_TI\obj\Debug\net10.0\Examen_Primer_Parcial_TI.AssemblyInfoInputs.cache
+D:\Repositorios\Organizations\FISEI-Tecnologias y Desarrollo Web\Examen_Primer_Parcial_TI\Examen_Primer_Parcial_TI\obj\Debug\net10.0\Examen_Primer_Parcial_TI.AssemblyInfo.cs
+D:\Repositorios\Organizations\FISEI-Tecnologias y Desarrollo Web\Examen_Primer_Parcial_TI\Examen_Primer_Parcial_TI\obj\Debug\net10.0\Examen_Primer_Parcial_TI.csproj.CoreCompileInputs.cache
+D:\Repositorios\Organizations\FISEI-Tecnologias y Desarrollo Web\Examen_Primer_Parcial_TI\Examen_Primer_Parcial_TI\obj\Debug\net10.0\Examen_Primer_Parcial_TI.dll
+D:\Repositorios\Organizations\FISEI-Tecnologias y Desarrollo Web\Examen_Primer_Parcial_TI\Examen_Primer_Parcial_TI\obj\Debug\net10.0\refint\Examen_Primer_Parcial_TI.dll
+D:\Repositorios\Organizations\FISEI-Tecnologias y Desarrollo Web\Examen_Primer_Parcial_TI\Examen_Primer_Parcial_TI\obj\Debug\net10.0\Examen_Primer_Parcial_TI.pdb
+D:\Repositorios\Organizations\FISEI-Tecnologias y Desarrollo Web\Examen_Primer_Parcial_TI\Examen_Primer_Parcial_TI\obj\Debug\net10.0\Examen_Primer_Parcial_TI.genruntimeconfig.cache
+D:\Repositorios\Organizations\FISEI-Tecnologias y Desarrollo Web\Examen_Primer_Parcial_TI\Examen_Primer_Parcial_TI\obj\Debug\net10.0\ref\Examen_Primer_Parcial_TI.dll
+C:\Users\HP 2024\Desktop\ACOSTA_CRISTAL\Examen_Primer_Parcial_TI\Examen_Primer_Parcial_TI\bin\Debug\net10.0\Examen_Primer_Parcial_TI.exe
+C:\Users\HP 2024\Desktop\ACOSTA_CRISTAL\Examen_Primer_Parcial_TI\Examen_Primer_Parcial_TI\bin\Debug\net10.0\Examen_Primer_Parcial_TI.deps.json
+C:\Users\HP 2024\Desktop\ACOSTA_CRISTAL\Examen_Primer_Parcial_TI\Examen_Primer_Parcial_TI\bin\Debug\net10.0\Examen_Primer_Parcial_TI.runtimeconfig.json
+C:\Users\HP 2024\Desktop\ACOSTA_CRISTAL\Examen_Primer_Parcial_TI\Examen_Primer_Parcial_TI\bin\Debug\net10.0\Examen_Primer_Parcial_TI.dll
+C:\Users\HP 2024\Desktop\ACOSTA_CRISTAL\Examen_Primer_Parcial_TI\Examen_Primer_Parcial_TI\bin\Debug\net10.0\Examen_Primer_Parcial_TI.pdb
+C:\Users\HP 2024\Desktop\ACOSTA_CRISTAL\Examen_Primer_Parcial_TI\Examen_Primer_Parcial_TI\obj\Debug\net10.0\Examen_Primer_Parcial_TI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP 2024\Desktop\ACOSTA_CRISTAL\Examen_Primer_Parcial_TI\Examen_Primer_Parcial_TI\obj\Debug\net10.0\Examen_Primer_Parcial_TI.AssemblyInfoInputs.cache
+C:\Users\HP 2024\Desktop\ACOSTA_CRISTAL\Examen_Primer_Parcial_TI\Examen_Primer_Parcial_TI\obj\Debug\net10.0\Examen_Primer_Parcial_TI.AssemblyInfo.cs
+C:\Users\HP 2024\Desktop\ACOSTA_CRISTAL\Examen_Primer_Parcial_TI\Examen_Primer_Parcial_TI\obj\Debug\net10.0\Examen_Primer_Parcial_TI.csproj.CoreCompileInputs.cache
+C:\Users\HP 2024\Desktop\ACOSTA_CRISTAL\Examen_Primer_Parcial_TI\Examen_Primer_Parcial_TI\obj\Debug\net10.0\Examen_Primer_Parcial_TI.dll
+C:\Users\HP 2024\Desktop\ACOSTA_CRISTAL\Examen_Primer_Parcial_TI\Examen_Primer_Parcial_TI\obj\Debug\net10.0\refint\Examen_Primer_Parcial_TI.dll
+C:\Users\HP 2024\Desktop\ACOSTA_CRISTAL\Examen_Primer_Parcial_TI\Examen_Primer_Parcial_TI\obj\Debug\net10.0\Examen_Primer_Parcial_TI.pdb
+C:\Users\HP 2024\Desktop\ACOSTA_CRISTAL\Examen_Primer_Parcial_TI\Examen_Primer_Parcial_TI\obj\Debug\net10.0\Examen_Primer_Parcial_TI.genruntimeconfig.cache
+C:\Users\HP 2024\Desktop\ACOSTA_CRISTAL\Examen_Primer_Parcial_TI\Examen_Primer_Parcial_TI\obj\Debug\net10.0\ref\Examen_Primer_Parcial_TI.dll
